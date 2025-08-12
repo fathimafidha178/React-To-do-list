@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  background-color: white;
+}
+
+.container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.color {
+  text-align: center;
+  
+  margin-bottom: 50px;
+  color: brown;
+}
+
+
+.add-column {
+  display: flex;    
+  gap: 60px;
+}
+
+input[type="text"],
+input[type="date"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid white;
+  border-radius: 6px;
+  
+}
+
+
+.buy-book {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.add-column,
+.available-item h3,
+.bought-item h3,
+.return-item h3 {
+  font-size: 18px;
+  color: black;
+  margin-bottom: 15px;
+  padding-bottom: 5px;
+}
+
+
+.buy-book,
+.bought-book,
+.return-book {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.buy-book span,
+.bought-book span,
+.return-book span {
+  font-size: 16px;
+  color: black;
+}
+
+.add-item button,.buy-book button,
+.bought-book button {
+  padding: 6px 12px;
+  background-color: #007bff;       
+  color: white;
+  border: none;
+  border-radius: 8px;
+ 
+}
+
+.add-item button:hover,.buy-book button:hover,
+.bought-book button:hover {
+  background-color: #0056b3;        
+}
+
+
+.bought-book {
+  background-color: beige;
+   padding: 20px;
+  border-radius: 10px;
+}
+
+.buy-book{
+   background-color: linen;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.return-book{
+   background-color: lightgray;
+   padding: 20px;
+  border-radius: 10px;
+
+}
+
+.add-item {
+  background-color: antiquewhite;
+  padding: 20px;
+  border-radius: 10px;
+
+}
